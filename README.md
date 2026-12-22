@@ -1,3 +1,7 @@
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/duborui117-jpg/turning-room-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/duborui117-jpg/turning-room-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+
 # The Turning Room — 2,592 Escapes
 
 An original Canvas 2D escape room built inside a great brass gimbal observatory-library. Rotate the entire room in 90° steps (`0°`, `90°`, `180°`, `270°`) so gravity reshapes every loose object, reveals hidden clues, and aligns three foreground vault-door locks.
